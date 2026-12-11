@@ -1,0 +1,253 @@
+{
+  "name": "asius-ipas",
+  "identifier": "com.github.ashtonbenson.asius-ipas",
+  "sourceURL": "https://raw.githubusercontent.com/AshtonBenson/asius-ipas/main/repo.json",
+  "apps": [
+    {
+      "name": "Ascended",
+      "bundleIdentifier": "com.ascended.ascended-prod",
+      "developerName": "AshtonBenson (publisher)",
+      "localizedDescription": "First batch of IPAs. All done. If you know you know.",
+      "iconURL": "https://raw.githubusercontent.com/AshtonBenson/asius-ipas/main/icons/com.ascended.ascended-prod.png",
+      "versions": [
+        {
+          "version": "2.4.3",
+          "buildVersion": "37",
+          "minOSVersion": "18.0",
+          "date": "2026-12-11T02:26:25Z",
+          "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/tested/Ascended-2.4.3.ipa",
+          "size": 320541184,
+          "sha256": "82fd5c5d011edab04d0507abf1eefdc8c83c43addd2b860c2bbfc8f57177730b",
+          "localizedDescription": "First batch of IPAs. All done. If you know you know."
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.developer.applesignin",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.access",
+          "com.apple.developer.healthkit.background-delivery",
+          "com.apple.developer.team-identifier"
+        ],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "Ascended needs access to your photos so you can choose a new avatar picture.",
+          "NSHealthUpdateUsageDescription": "Ascended reads your workouts, steps, and active minutes from Apple Health so every real-world effort powers your journey — earning XP, advancing missions, and leveling up your hero. Your training becomes your adventure.",
+          "NSHealthShareUsageDescription": "Ascended reads your workouts, steps, and active minutes from Apple Health so your real-world training can count toward your XP, missions, and progress."
+        }
+      },
+      "version": "2.4.3",
+      "versionDate": "2026-12-11T02:26:25Z",
+      "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/tested/Ascended-2.4.3.ipa",
+      "size": 320541184,
+      "versionDescription": "First batch of IPAs. All done. If you know you know.",
+      "beta": false
+    },
+    {
+      "name": "Episode",
+      "bundleIdentifier": "com.neonfun.catalog",
+      "developerName": "AshtonBenson (publisher)",
+      "localizedDescription": "First batch of IPAs. All done. If you know you know.",
+      "iconURL": "https://raw.githubusercontent.com/AshtonBenson/asius-ipas/main/icons/com.neonfun.catalog.png",
+      "versions": [
+        {
+          "version": "27.43",
+          "buildVersion": "27.43",
+          "minOSVersion": "15.0",
+          "date": "2026-12-11T02:26:25Z",
+          "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/tested/Episode-v27.43.ipa",
+          "size": 205511540,
+          "sha256": "0d77dacadba1e03e1e179229bfc37504ec0816b88c508c22ba5298a78b5c015f",
+          "localizedDescription": "First batch of IPAs. All done. If you know you know."
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.developer.applesignin",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.game-center",
+          "com.apple.developer.team-identifier",
+          "com.apple.security.application-groups",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSCalendarsUsageDescription": "To get the latest Episode updates",
+          "NSCameraUsageDescription": "Some ad content may access camera to take picture.",
+          "NSLocationAlwaysUsageDescription": "Location may be used for showing relevant and personalized ads",
+          "NSLocationWhenInUseUsageDescription": "Location may be used for showing relevant and personalized ads",
+          "NSMicrophoneUsageDescription": "We use the microphone to convert speech to text.",
+          "NSMotionUsageDescription": "Some ad content may require access to accelerometer for interactive ad experience.",
+          "NSPhotoLibraryAddUsageDescription": "To share your favorite Episode moments",
+          "NSPhotoLibraryUsageDescription": "To share your favorite Episode moments",
+          "NSUserTrackingUsageDescription": "This info will be used to deliver personalized promotions and advertising offers to you"
+        }
+      },
+      "version": "27.43",
+      "versionDate": "2026-12-11T02:26:25Z",
+      "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/tested/Episode-v27.43.ipa",
+      "size": 205511540,
+      "versionDescription": "First batch of IPAs. All done. If you know you know.",
+      "beta": false
+    },
+    {
+      "name": "Simply Draw",
+      "bundleIdentifier": "com.joytunes.Draw",
+      "developerName": "AshtonBenson (publisher)",
+      "localizedDescription": "First batch of IPAs. All done. If you know you know.",
+      "iconURL": "https://raw.githubusercontent.com/AshtonBenson/asius-ipas/main/icons/com.joytunes.Draw.png",
+      "versions": [
+        {
+          "version": "1.22.0",
+          "buildVersion": "999",
+          "minOSVersion": "15.2",
+          "date": "2026-12-11T02:26:25Z",
+          "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/tested/SimplyDraw-v1.22.0.ipa",
+          "size": 48946646,
+          "sha256": "ad8434dfd6940386e656f372040c8957ea91f6510eca227ba6247c3b661e5cab",
+          "localizedDescription": "First batch of IPAs. All done. If you know you know."
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.developer.applesignin",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.team-identifier",
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "This app needs access to camera to take pictures of your drawings.",
+          "NSMicrophoneUsageDescription": "Simply Draw uses the microphone to record your feedback.",
+          "NSPhotoLibraryUsageDescription": "This app needs access to photo library to select images.",
+          "NSUserTrackingUsageDescription": "Help Simply Draw reach more people who are passionate about drawing by reducing unnecessary ads."
+        }
+      },
+      "version": "1.22.0",
+      "versionDate": "2026-12-11T02:26:25Z",
+      "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/tested/SimplyDraw-v1.22.0.ipa",
+      "size": 48946646,
+      "versionDescription": "First batch of IPAs. All done. If you know you know.",
+      "beta": false
+    },
+    {
+      "name": "Spotify",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "AshtonBenson (publisher)",
+      "localizedDescription": "First batch of IPAs. All done. If you know you know.",
+      "iconURL": "https://raw.githubusercontent.com/AshtonBenson/asius-ipas/main/icons/com.spotify.client.png",
+      "versions": [
+        {
+          "version": "9.2.0",
+          "buildVersion": "920002054",
+          "minOSVersion": "15.0",
+          "date": "2026-12-11T02:26:25Z",
+          "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/tested/Spotify-9.2.0.ipa",
+          "size": 149803958,
+          "sha256": "4f2ccb2e9e5e7985bdc5c00345ba922e45b14f0d68cdfd4c4445bb97351bdf8d",
+          "localizedDescription": "First batch of IPAs. All done. If you know you know."
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.developer.applesignin",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.carplay-audio",
+          "com.apple.developer.declared-age-range",
+          "com.apple.developer.game-center",
+          "com.apple.developer.group-session",
+          "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.access",
+          "com.apple.developer.networking.multicast",
+          "com.apple.developer.networking.wifi-info",
+          "com.apple.developer.siri",
+          "com.apple.developer.storekit.custom-purchase-link.allowed-regions",
+          "com.apple.developer.team-identifier",
+          "com.apple.developer.ubiquity-kvstore-identifier",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "This will let you play your imported music on Spotify.",
+          "NSBluetoothAlwaysUsageDescription": "This lets you unlock new ways of interacting with other devices compatible with Spotify via Bluetooth.",
+          "NSCalendarsUsageDescription": "This lets Spotify view and add events to your calendar.",
+          "NSCalendarsWriteOnlyAccessUsageDescription": "This lets Spotify add events to your calendar.",
+          "NSCameraUsageDescription": "This lets you use your camera to scan or upload images.",
+          "NSContactsUsageDescription": "This lets Spotify access calendars you may have shared with your contacts.",
+          "NSFaceIDUsageDescription": "This lets you set access restrictions using Face ID.",
+          "NSHealthShareUsageDescription": "Spotify will use HealthKit data to provide personalised audio recommendations for your workouts.",
+          "NSHealthUpdateUsageDescription": "Spotify will use HealthKit data to provide personalised audio recommendations for your workouts.",
+          "NSLocalNetworkUsageDescription": "This lets you listen on different devices. Spotify will also get access to local audio files.",
+          "NSLocationWhenInUseUsageDescription": "Your location is used to improve your recommendations and experience on Spotify.",
+          "NSMicrophoneUsageDescription": "This lets you control Spotify using your voice.",
+          "NSMotionUsageDescription": "We will use this to understand which audio motivates you most.",
+          "NSPhotoLibraryAddUsageDescription": "This lets you save images to your Photo Library.",
+          "NSPhotoLibraryUsageDescription": "This lets you select images from your Photo Library.",
+          "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads or content to you."
+        }
+      },
+      "version": "9.2.0",
+      "versionDate": "2026-12-11T02:26:25Z",
+      "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/tested/Spotify-9.2.0.ipa",
+      "size": 149803958,
+      "versionDescription": "First batch of IPAs. All done. If you know you know.",
+      "beta": false
+    },
+    {
+      "name": "Strong",
+      "bundleIdentifier": "com.cameronchow.Strong",
+      "developerName": "AshtonBenson (publisher)",
+      "localizedDescription": "First batch of IPAs. All done. If you know you know.",
+      "iconURL": "https://raw.githubusercontent.com/AshtonBenson/asius-ipas/main/icons/com.cameronchow.Strong.png",
+      "versions": [
+        {
+          "version": "6.5.1",
+          "buildVersion": "8388",
+          "minOSVersion": "15.0",
+          "date": "2026-12-11T02:26:25Z",
+          "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/tested/Strong-v6.5.1.ipa",
+          "size": 47377068,
+          "sha256": "74b5f446084285196684f109a063d2f6a05a7eaa08728baa8eef7517ea68a079",
+          "localizedDescription": "First batch of IPAs. All done. If you know you know."
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.developer.applesignin",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.access",
+          "com.apple.developer.healthkit.background-delivery",
+          "com.apple.developer.siri",
+          "com.apple.developer.team-identifier",
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Strong requires camera access for profile and progress pictures",
+          "NSHealthShareUsageDescription": "Strong uses Apple Health to read workout metrics and sync your measurements.",
+          "NSHealthUpdateUsageDescription": "Strong uses Apple Health to save workouts to Activity and sync your measurements.",
+          "NSPhotoLibraryAddUsageDescription": "Strong requires photo library access for profile and progress pictures",
+          "NSPhotoLibraryUsageDescription": "Strong requires photo library access for profile and progress pictures",
+          "NSSiriUsageDescription": "Strong uses your routine names to start workouts using Siri."
+        }
+      },
+      "version": "6.5.1",
+      "versionDate": "2026-12-11T02:26:25Z",
+      "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/tested/Strong-v6.5.1.ipa",
+      "size": 47377068,
+      "versionDescription": "First batch of IPAs. All done. If you know you know.",
+      "beta": false
+    }
+  ],
+  "news": []
+}
