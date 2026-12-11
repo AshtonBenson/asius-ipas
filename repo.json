@@ -57,9 +57,9 @@
           "buildVersion": "27.43",
           "minOSVersion": "15.0",
           "date": "2026-12-11T02:26:25Z",
-          "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/tested/Episode-v27.43.ipa",
-          "size": 205511540,
-          "sha256": "0d77dacadba1e03e1e179229bfc37504ec0816b88c508c22ba5298a78b5c015f",
+          "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/tested/Episode_v27.43-FlakeyStudios.ipa",
+          "size": 197624207,
+          "sha256": "26e26a8fb2938a656518371ff5fc4d982a3affb69f854897548c420447eb4757",
           "localizedDescription": "First batch of IPAs. All done. If you know you know."
         }
       ],
@@ -88,8 +88,8 @@
       },
       "version": "27.43",
       "versionDate": "2026-12-11T02:26:25Z",
-      "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/tested/Episode-v27.43.ipa",
-      "size": 205511540,
+      "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/tested/Episode_v27.43-FlakeyStudios.ipa",
+      "size": 197624207,
       "versionDescription": "First batch of IPAs. All done. If you know you know.",
       "beta": false
     },
