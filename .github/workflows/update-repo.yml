@@ -1,0 +1,53 @@
+name: Update IPA source
+
+on:
+  release:
+    types: [published, edited, deleted, unpublished]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-ipa-source-main
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: macos-latest
+    timeout-minutes: 120
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Generate source
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          SOURCE_NAME: ${{ vars.SOURCE_NAME }}
+          SOURCE_IDENTIFIER: ${{ vars.SOURCE_IDENTIFIER }}
+          DEVELOPER_NAME: ${{ vars.DEVELOPER_NAME }}
+        run: python scripts/generate_repo.py
+
+      - name: Commit generated files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
+          git add -- repo.json icons/
+
+          if git diff --cached --quiet; then
+            echo "Already up to date."
+            exit 0
+          fi
+
+          git commit -m "Automatically update IPA source"
+          git push origin HEAD:main
