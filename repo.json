@@ -46,6 +46,54 @@
       "beta": false
     },
     {
+      "name": "Cronometer",
+      "bundleIdentifier": "CRONOMETER-GOLD",
+      "developerName": "AshtonBenson (publisher)",
+      "localizedDescription": "Cronometer — published via GitHub Releases.",
+      "iconURL": "https://raw.githubusercontent.com/AshtonBenson/asius-ipas/main/icons/CRONOMETER-GOLD.png",
+      "versions": [
+        {
+          "version": "4.60.8",
+          "buildVersion": "4216",
+          "minOSVersion": "15.5",
+          "date": "2026-12-13T19:09:04Z",
+          "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/untested/_Cronometer_v4.60.8-AppAssassin.ipa",
+          "size": 63005402,
+          "sha256": "bc25d1441d115fdb262022c8f785884e62f3ac1fa0f681a42602695a94196958"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.access",
+          "com.apple.developer.healthkit.background-delivery",
+          "com.apple.developer.team-identifier",
+          "com.apple.security.application-groups",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Not used by our app (APIs pulled in from flutter plugin)",
+          "NSCalendarsUsageDescription": "We do not require calendar permissions",
+          "NSCameraUsageDescription": "Required to enable Photo Logging, Barcode Scan, Notes and Snapshots features.",
+          "NSHealthShareUsageDescription": "Cronometer Inc. does not share any data with external parties, this data is only used to allow read/writes to AppleHealth",
+          "NSHealthUpdateUsageDescription": "Cronometer Inc. does not share any data with external parties, this data is only used to allow read/writes to AppleHealth",
+          "NSMicrophoneUsageDescription": "Speech Recognition is required to enable Voice Logging.",
+          "NSPhotoLibraryUsageDescription": "Required to enable Photo Logging, Barcode Scan, Notes and Snapshots features.",
+          "NSSpeechRecognitionUsageDescription": "Speech Recognition is required to enable Voice Logging.",
+          "NSUserTrackingUsageDescription": "Your data will be used to improve and personalize your experience."
+        }
+      },
+      "version": "4.60.8",
+      "versionDate": "2026-12-13T19:09:04Z",
+      "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/untested/_Cronometer_v4.60.8-AppAssassin.ipa",
+      "size": 63005402,
+      "versionDescription": "",
+      "beta": true
+    },
+    {
       "name": "Episode",
       "bundleIdentifier": "com.neonfun.catalog",
       "developerName": "AshtonBenson (publisher)",
