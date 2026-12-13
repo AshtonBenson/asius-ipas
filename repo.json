@@ -135,6 +135,51 @@
       "beta": false
     },
     {
+      "name": "SlowRead",
+      "bundleIdentifier": "com.adriamatz.SlowRead",
+      "developerName": "AshtonBenson (publisher)",
+      "localizedDescription": "SlowRead — published via GitHub Releases.",
+      "iconURL": "https://raw.githubusercontent.com/AshtonBenson/asius-ipas/main/icons/com.adriamatz.SlowRead.png",
+      "versions": [
+        {
+          "version": "1.0.34",
+          "buildVersion": "293",
+          "minOSVersion": "17.6",
+          "date": "2026-12-13T20:04:50Z",
+          "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/Releasev3/SlowRead_v1.0.34.ipa",
+          "size": 120745469,
+          "sha256": "4f2464dae7bb11bac826065e1b6f6f184bd271931f2b6545a5e931f007402da0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.developer.applesignin",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.devicecheck.appattest-environment",
+          "com.apple.developer.family-controls",
+          "com.apple.developer.icloud-container-environment",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.team-identifier",
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "SlowRead uses the camera to scan books and book spines for your library.",
+          "NSPhotoLibraryAddUsageDescription": "SlowRead saves your exported bookshelf pictures to your photo library.",
+          "NSPhotoLibraryUsageDescription": "SlowRead creates an album with the covers of the books you finished, for the Photos face on Apple Watch.",
+          "NSUserTrackingUsageDescription": "This lets us measure which ads bring readers to SlowRead, for example counting installs that came from a TikTok ad. There is no advertising inside SlowRead, and your library is never shared."
+        }
+      },
+      "version": "1.0.34",
+      "versionDate": "2026-12-13T20:04:50Z",
+      "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/Releasev3/SlowRead_v1.0.34.ipa",
+      "size": 120745469,
+      "versionDescription": "",
+      "beta": false
+    },
+    {
       "name": "Spotify",
       "bundleIdentifier": "com.spotify.client",
       "developerName": "AshtonBenson (publisher)",
