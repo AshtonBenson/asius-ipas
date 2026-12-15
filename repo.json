@@ -97,18 +97,17 @@
       "name": "Episode",
       "bundleIdentifier": "com.neonfun.catalog",
       "developerName": "AshtonBenson (publisher)",
-      "localizedDescription": "First batch of IPAs. All done. If you know you know.",
+      "localizedDescription": "Episode — published via GitHub Releases.",
       "iconURL": "https://raw.githubusercontent.com/AshtonBenson/asius-ipas/main/icons/com.neonfun.catalog.png",
       "versions": [
         {
           "version": "27.43",
           "buildVersion": "27.43",
           "minOSVersion": "15.0",
-          "date": "2026-12-11T02:26:25Z",
-          "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/tested/Episode_v27.43-FlakeyStudios.ipa",
-          "size": 197624207,
-          "sha256": "26e26a8fb2938a656518371ff5fc4d982a3affb69f854897548c420447eb4757",
-          "localizedDescription": "First batch of IPAs. All done. If you know you know."
+          "date": "2026-12-15T18:12:04Z",
+          "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/Episode/Episode_v27.43-FlakeyStudios.ipa",
+          "size": 199994976,
+          "sha256": "53c1fdff17b667ac323d99ead8417fdb0f49bae844391357ad2f5da86e85e62c"
         }
       ],
       "appPermissions": {
@@ -135,10 +134,10 @@
         }
       },
       "version": "27.43",
-      "versionDate": "2026-12-11T02:26:25Z",
-      "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/tested/Episode_v27.43-FlakeyStudios.ipa",
-      "size": 197624207,
-      "versionDescription": "First batch of IPAs. All done. If you know you know.",
+      "versionDate": "2026-12-15T18:12:04Z",
+      "downloadURL": "https://github.com/AshtonBenson/asius-ipas/releases/download/Episode/Episode_v27.43-FlakeyStudios.ipa",
+      "size": 199994976,
+      "versionDescription": "",
       "beta": false
     },
     {
